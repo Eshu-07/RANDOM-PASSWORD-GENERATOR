@@ -1,0 +1,6 @@
+{
+  "name": "Random Password Generator",
+  "description": "A premium, cryptographically secure password generator with Python CustomTkinter UI, secrets module integration, strength meter, and downloadable source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
